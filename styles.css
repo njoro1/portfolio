@@ -1,0 +1,104 @@
+/* 1. Selector */
+h1 {
+	/* 2. Declaration Block (Property: Value;) */
+	color: blue;
+	font-size: 48px;
+	text-align: center;
+}
+
+.red {
+	color: red;
+	text-align: center;
+}
+
+#green {
+	color: green;
+}
+
+body {
+	/*background-color: #f4f4f4;*/
+	font-family: "Montserrat";
+}
+
+p {
+	padding: 20px;
+}
+
+#main-content {
+	margin: 0px auto;
+}
+
+nav {
+	text-align: center;
+}
+
+nav ul li {
+	display: inline-block;
+	padding: 10px 15px;
+}
+
+nav ul li:hover {
+	color: #333;
+}
+
+.left-column {
+	float: left;
+	width: 35%;
+	padding: 20px;
+}
+
+.right-column {
+	float: right;
+	width: 50%;
+	padding: 20px;
+}
+
+footer {
+	clear: both;
+}
+
+a {
+	text-decoration: none;
+	color: #4A90E2;
+}
+
+a:hover {
+	color: red;
+	font-weight: bold;
+}
+
+.download-button {
+	display: inline-block;
+	background-color: 4A90E2;
+	color: black;
+	padding: 10px 20px;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.download-button:hover {
+	background-color: #3870B9;
+	color: white;
+}
+
+/* 1. Default (Light Mode) Styles */
+body {
+background-color: #f0f0f0; /* Very light gray */
+color: #1a1a1a; /* Dark text */
+transition: background-color 0.5s, color 0.5s; /* Smooth visual transition */
+}
+
+/* 2. Dark Mode Overrides (Only applies when the .dark-mode class is added) */
+.dark-mode {
+background-color: #1a1a1a; /* Very dark gray */
+color: #f0f0f0; /* Light text */
+}
+
+/* 3. Apply overrides to children as well */
+.dark-mode h1, .dark-mode h2 {
+color: #99FFFF; /* Bright accent color for headings */
+}
+
+.dark-mode a {
+	color: #4A90E2;
+}
